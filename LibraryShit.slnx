@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BussinessLayer\BussinessLayer.csproj" Id="d7574272-8381-4817-ad37-625fb56768c5" />
+  <Project Path="DataAccessLayer\DataAccessLayer.csproj" Id="55e3ba03-088c-4604-baf4-889f04094089" />
+  <Project Path="LibraryApp\LibraryApp.csproj" Id="8bc1f191-f155-4f01-a5a4-92643e5dcc2a" />
+</Solution>
